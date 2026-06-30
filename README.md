@@ -1,6 +1,6 @@
-# 💰 Loan Default Prediction using XGBoost
+#  Loan Default Prediction using XGBoost
 
-A Machine Learning web application that predicts whether a customer is likely to default on a loan based on their financial information. The application is built using **XGBoost** for prediction and **Streamlit** for an interactive user interface.
+A Machine Learning web application that predicts whether a customer is likely to default on a loan based on their financial information. The application is built using XGBoost for prediction and **Streamlit** for an interactive user interface.
 
 
 #Project Overview
@@ -19,7 +19,7 @@ The project includes:
 
 
 
-## 🚀 Features
+##  Features
 
 - Predicts loan default risk
 - Displays probability of default
